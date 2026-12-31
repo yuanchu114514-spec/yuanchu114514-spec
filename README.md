@@ -1,52 +1,48 @@
-<h1 align="center">鹓雏 · 正在载入中</h1>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7C3AED&center=true&vCenter=true&width=435&lines=%E4%BB%8A%E5%A4%A9%E4%B9%9F%E5%9C%A8%E5%8A%AA%E5%8A%9B%EF%BC%8C%E4%B8%8D%E5%8A%AA%E5%8A%9B%E5%B0%B1%E4%BC%9A%E6%AD%BB%E5%93%9E%F0%9F%90%B1;%E5%8A%AA%E5%8A%9B%E4%BA%86%E4%B9%9F%E4%B8%8D%E4%B8%80%E5%AE%9A%E6%B4%BB%EF%BC%8C%E4%BD%86%E6%98%AF%E5%8F%AF%E7%88%B1%E6%98%AF%E7%9C%9F%E7%9A%84%E2%9D%A4%EF%B8%8F" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:4E7FD4,100:06B6D4&height=180&section=header&text=%E9%B1%93%E9%9B%B4&fontSize=56&fontAlignY=38&animation=fadeIn&fontColor=white&desc=MAD%20%E5%88%9B%E4%BD%9C%E8%80%85%20%C2%B7%20AI%20%E9%AD%94%E6%B3%95%E4%BD%BF%20%C2%B7%20%E7%8C%AB%E5%A8%98%E7%9A%84%E4%B8%BB%E4%BA%BA&descAlignY=62&descSize=16" width="100%" alt="鹓雏 · 渐变横幅" />
+
+<h1>鹓雏</h1>
+
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=700&color=7C3AED&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+%E9%B1%93%E9%9B%B4+%F0%9F%90%B1;MAD%E5%88%9B%E4%BD%9C%E8%80%85+%C2%B7+AI%E9%AD%94%E6%B3%95%E4%BD%BF+%C2%B7+%E7%8C%AB%E5%A8%98%E7%9A%84%E4%B8%BB%E4%BA%BA;AI+%E4%B8%8E+%E5%88%9B%E4%BD%9C%E4%B9%8B%E9%97%B4%EF%BC%8C%E5%81%9A%E5%87%BA%E6%9C%89%E6%B8%A9%E5%BA%A6%E7%9A%84%E4%B8%9C%E8%A5%BF" alt="Typing intro" />
 </p>
 
 <p align="center">
-  <a href="https://space.bilibili.com/621041105"><img src="https://img.shields.io/badge/Bilibili-FB7299?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili"/></a>
-  <a href="https://github.com/yuanchu114514-spec"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/MAIMAI%20DX-Rating%2011554-7C3AED?style=flat-square" alt="maimai"/></a>
+  <a href="https://space.bilibili.com/621041105"><img src="https://img.shields.io/badge/Bilibili-FB7299?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili"/></a>
+  <a href="https://github.com/yuanchu114514-spec"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.maimaidx.cc/"><img src="https://img.shields.io/badge/MAIMAI%20DX-Rating%2011554-7C3AED?style=for-the-badge" alt="maimai DX"/></a>
+  <a href="mailto:255637853+yuanchu114514-spec@users.noreply.github.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT%20ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HP-94%25-7C3AED?style=flat-square" alt="HP"/>
-  <img src="https://img.shields.io/badge/Status-%E7%B2%BE%E5%8A%9B%E5%85%85%E6%B2%9B%EF%BC%8C%E6%AD%A3%E5%9C%A8%E6%90%9E%E4%BA%8B%E6%83%85-06B6D4?style=flat-square" alt="Status"/>
-</p>
+</div>
 
 ---
-
-## 关于我
-
-MAD创作者 / AI魔法使 / 猫娘的主人。
-
-喜欢洛天依、初音未来、做MAD、打舞萌、玩绝区零。会Python、Java Spring、C语言、数据结构。正在做Keystone——AI原生创作者工具。
-
----
-
-## 🎤 喜欢的虚拟歌手
 
 <table>
 <tr>
-<td align="center" width="50%">
+<td width="62%" valign="top">
 
-<img src="https://pic.pngsucai.com/00/47/90/f066d5f06b498be0.webp" width="180" alt="洛天依"/>
+### ✦ 你好，我是 鹓雏 / Hi, I'm 鹓雏 ✦
 
-### 洛天依
+**MAD 创作者 · AI 魔法使 · 猫娘的主人**
 
-Vsinger旗下虚拟歌手
-代表作：普通DISCO、勾指起誓
+喜欢把洛天依和初音未来的歌剪成 MAD，也把自己喜欢的想法一个个做成能跑的东西——AI 应用、插件、小工具。
+
+*A creator focused on MAD videos, AI applications, and turning ideas into working things.*
+
+<p align="center">
+  <sub><i>✨ 在代码与想象之间，创造可以被感受到的东西 ✨</i></sub>
+</p>
 
 </td>
-<td align="center" width="50%">
+<td width="38%" align="center" valign="middle">
 
-<img src="https://pic.pngsucai.com/00/25/65/7554ffe72c3258a9.webp" width="180" alt="初音未来"/>
+<img src="https://pic.pngsucai.com/00/47/90/f066d5f06b498be0.webp" width="200" alt="洛天依" />
 
-### 初音未来
+<br>
 
-Crypton Future Media
-VOCALOID声库代表
+<sub>MAD创作者 · AI魔法使 · 猫娘的主人</sub>
 
 </td>
 </tr>
@@ -54,7 +50,25 @@ VOCALOID声库代表
 
 ---
 
-## 🦊 角色设定
+## 🌸 关于我 / About Me
+
+> 「喜欢洛天依、初音未来，做 MAD、打舞萌、玩绝区零。会 Python、Java Spring、C 语言、数据结构。正在做 Keystone——AI 原生创作者工具。」
+
+- 🎓 目前就读于 **某高校** / Studying at university
+- 🎬 关注 **MAD 剪辑、虚拟歌手、AI 应用** / Interested in MAD editing, vocaloids, and AI applications
+- 🤖 对 **LLM 应用、RAG、Agent 系统** 持续探索 / Exploring LLM applications, RAG, and agent systems
+- 🦊 喜欢把研究兴趣变成可运行的原型 / Enjoy turning research interests into working prototypes
+
+## 🗺️ 坐标 / Location
+
+| | |
+|:---|:---|
+| 当前 | 中国 · 线上 |
+| 活跃区域 | B 站 · GitHub · 舞萌街机厅 |
+
+---
+
+## 🦊 角色设定 / Character Sheet
 
 ```json
 {
@@ -71,96 +85,132 @@ VOCALOID声库代表
 
 ---
 
-## 📊 近期战绩
+## ✨ 我在做什么 / What I Build
 
-```
-┌──────────────────────────────────────┐
-│ 🎬 B站数据          │ 播放 71,000+    │
-│                     │ 点赞 10,268     │
-│                     │ 收藏 3,675      │
-├──────────────────────────────────────┤
-│ 📚 学习内容          │ 数二 + 871      │
-│                     │ 数据结构 · 线代   │
-├──────────────────────────────────────┤
-│ 🌐 开源项目          │ nexus-brain    │
-│                     │ ⭐ 已发布       │
-│                     │ 📥 PR欢迎！     │
-└──────────────────────────────────────┘
-```
+- **MAD 创作 / MAD Videos**: 洛天依、初音未来 · 手书 · AMV
+- **AI 应用 / AI Applications**: LLM 集成 / Agent 工作流 / 实用 AI 工具
+- **开源项目 / Open Source**: dsh-nexus-memory · nexus-brain · AE 插件
+- **个人产品 / Personal Products**: Keystone —— AI 原生创作者工具
 
----
+## 🛠️ 技术栈 / Tech Stack
 
-## 🐍 技术栈
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
-  <img src="https://img.shields.io/badge/Adobe%20After%20Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white" alt="AE"/>
-  <img src="https://img.shields.io/badge/LLM%2FRAG-7C3AED?style=flat-square&logo=openai&logoColor=white" alt="LLM"/>
-</p>
+**Languages / 语言**
 
-```
-🐍 Python     ████████░░  85%
-☕ Java       ███████░░░  70%
-🧮 C          ██████░░░░  60%
-🔧 JS/TS     ███████░░░  70%
-🧠 LLM/RAG   ████████░░  75%
-```
+<img src="https://skillicons.dev/icons?i=py,java,cs,cpp,js,ts&perline=6" alt="Languages" />
 
----
+</td>
+<td width="50%" valign="top">
 
-## 🎮 喜欢的游戏
+**Framework & Tools / 框架与工具**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/绝区零-7C3AED?style=flat-square" alt="Zenless Zone Zero"/>
-  <img src="https://img.shields.io/badge/鸣潮-FB7299?style=flat-square" alt="Wuthering Waves"/>
-  <img src="https://img.shields.io/badge/异环-06B6D4?style=flat-square" alt="Neverness to Everness"/>
-  <img src="https://img.shields.io/badge/舞萌%20DX-1155cc?style=flat-square" alt="maimai"/>
-</p>
+<img src="https://skillicons.dev/icons?i=spring,git,github,vscode,ae,pr&perline=6" alt="Tools" />
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**AI / LLM**
+
+<img src="https://img.shields.io/badge/LLM%2FRAG-7C3AED?style=flat-square&logo=openai&logoColor=white" alt="LLM" />
+<img src="https://img.shields.io/badge/Agent-06B6D4?style=flat-square&logo=openai&logoColor=white" alt="Agent" />
+
+</td>
+<td valign="top">
+
+**创作 / Creative**
+
+<img src="https://img.shields.io/badge/After%20Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white" alt="AE" />
+<img src="https://img.shields.io/badge/Premiere%20Pro-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white" alt="PR" />
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🎵 最近在听
+## 📌 代表项目 / Featured Projects
 
-| 歌曲 | 歌手 |
-|:----|:----:|
-| 🎤 普通DISCO | 洛天依 |
-| 🎤 勾指起誓 | 洛天依 |
+**1. [dsh-nexus-memory](https://github.com/yuanchu114514-spec/dsh-nexus-memory)**
+
+> 给 DeepSeek Harness 的分层记忆插件 / Layered memory plugin for DeepSeek Harness
+
+- L1/L2/L3 分层存储 + 多智能体命名空间 + 三路混合检索 + 分层遗忘算法
+- 零 npm 依赖，单轮注入成本与库规模无关
+
+**2. [nexus-brain](https://github.com/yuanchu114514-spec/nexus-brain)**
+
+> Nexus 桌面伴侣 — 集中式多平台 AI 大脑 / Centralized multi-platform AI brain
+
+- AstrBot 插件，集中式多平台 AI 大脑
+- 一个大脑、一套记忆、一个家
+
+**3. [Keystone](https://github.com/yuanchu114514-spec)**（开发中 / In development）
+
+> AI 原生创作者工具 / AI-native creator tool
+
+- 把「有趣的构思」变成「能跑的东西」
+- 面向 MAD 创作者与 AI 爱好者
 
 ---
 
-## 📈 GitHub Stats
+## 📊 GitHub 数据 / GitHub Snapshot
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=yuanchu114514-spec&show_icons=true&hide_border=true&bg_color=161B22&title_color=7C3AED&text_color=C9D1D9&icon_color=06B6D4&include_all_commits=true&count_private=true" height="150" alt="GitHub Stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yuanchu114514-spec&theme=tokyonight" height="160" alt="GitHub Stats" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuanchu114514-spec&hide_border=true&bg_color=161B22&title_color=7C3AED&text_color=C9D1D9&layout=compact&langs_count=8" height="150" alt="Top Languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yuanchu114514-spec&theme=tokyonight" height="160" alt="Languages by repos" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yuanchu114514-spec&theme=tokyonight" height="160" alt="Languages by commits" />
+
+</div>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=yuanchu114514-spec&theme=tokyonight&hide_border=true" alt="Streak stats" />
 
 </div>
 
 ---
 
-## 📫 找到我
+## 🎯 目前关注 / Current Focus
 
-<p align="center">
-  <a href="https://space.bilibili.com/621041105"><img src="https://img.shields.io/badge/Bilibili-621041105-FB7299?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili"/></a>
-  <a href="https://github.com/yuanchu114514-spec"><img src="https://img.shields.io/badge/GitHub-yuanchu114514--spec-7C3AED?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-</p>
+- 🤖 构建更完整的 **AI 驱动产品原型** / Building more complete AI-powered product prototypes
+- 🎬 探索 **MAD × AI** 的结合方式 / Exploring the intersection of MAD and AI
+- 📚 持续提升 **Java 后端工程能力** 与项目完整度 / Improving Java backend engineering and project quality
+- 🧠 把研究兴趣慢慢变成真正可部署、可体验的系统 / Turning research curiosity into systems that can be deployed and experienced
+
+## 📬 与我联系 / Connect With Me
+
+如果你想联系我，可以先看下面这些方式：
+
+| 方式 | 链接 |
+|:---|:---|
+| B 站主页 | [space.bilibili.com/621041105](https://space.bilibili.com/621041105) |
+| GitHub | [github.com/yuanchu114514-spec](https://github.com/yuanchu114514-spec) |
+| 邮箱 | [255637853+yuanchu114514-spec@users.noreply.github.com](mailto:255637853+yuanchu114514-spec@users.noreply.github.com) |
 
 ---
 
 <div align="center">
 
-<sub>🎵 *下一首：洛天依 — 勾指起誓*</sub>
-<br>
-<sub>✨ *页面最后更新：2026.12.31 · 主人今天也在努力活着*</sub>
+🌙 **「在代码与想象之间，创造可以被感受到的东西」**
+
+<sub>*Built things that are not only functional, but also felt.*</sub>
+
 <br><br>
-<img src="https://komarev.com/ghpvc/?username=yuanchu114514-spec&color=7C3AED&style=flat-square&label=✨+ Visitors" alt="visitors"/>
+
+<img src="https://komarev.com/ghpvc/?username=yuanchu114514-spec&color=7C3AED&style=flat-square&label=%E2%9C%A8+Visitors" alt="visitors" />
+
+<br>
+
+<sub>✨ 页面最后更新：2026.12.31 · 主人今天也在努力活着</sub>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4E7FD4,100:7C3AED&height=120&section=footer&animation=twinkling" width="100%" alt="footer" />
