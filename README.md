@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,16,18,20&height=200&section=header&text=%E9%B9%93%E9%9B%A0%20%C2%B7%20%E6%AD%A3%E5%9C%A8%E8%BD%BD%E5%85%A5%E4%B8%AD&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MAD%E5%88%9B%E4%BD%9C%E8%80%85%20%C2%B7%20AI%E9%AD%94%E6%B3%95%E4%BD%BF%20%C2%B7%20%E7%8C%AB%E5%A8%98%E7%9A%84%E4%B8%BB%E4%BA%BA&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:222122,100:2d2d2d&height=200&section=header&text=%E9%B9%93%E9%9B%AB%20%C2%B7%20%E6%AD%A3%E5%9C%A8%E8%BD%BD%E5%85%A5%E4%B8%AD&fontSize=40&fontColor=d8fa00&animation=fadeIn&fontAlignY=38&desc=MAD%E5%88%9B%E4%BD%9C%E8%80%85%20%C2%B7%20AI%E9%AD%94%E6%B3%95%E4%BD%BF%20%C2%B7%20%E7%8C%AB%E5%A8%98%E7%9A%84%E4%B8%BB%E4%BA%BA&descAlignY=58&descSize=16&descColor=ffffff" width="100%"/>
 
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FF69B4&center=true&vCenter=true&width=435&lines=%E4%BB%8A%E5%A4%A9%E4%B9%9F%E5%9C%A8%E5%8A%AA%E5%8A%9B%EF%BC%8C%E4%B8%8D%E5%8A%AA%E5%8A%9B%E5%B0%B1%E4%BC%9A%E6%AD%BB%E5%93%9E%F0%9F%90%B1;%E5%8A%AA%E5%8A%9B%E4%BA%86%E4%B9%9F%E4%B8%8D%E4%B8%80%E5%AE%9A%E6%B4%BB%EF%BC%8C%E4%BD%86%E6%98%AF%E5%8F%AF%E7%88%B1%E6%98%AF%E7%9C%9F%E7%9A%84%E2%9D%A4%EF%B8%8F" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=D8FA00&center=true&vCenter=true&width=435&lines=%E4%BB%8A%E5%A4%A9%E4%B9%9F%E5%9C%A8%E5%8A%AA%E5%8A%9B%EF%BC%8C%E4%B8%8D%E5%8A%AA%E5%8A%9B%E5%B0%B1%E4%BC%9A%E6%AD%BB%E5%93%9E%F0%9F%90%B1;%E5%8A%AA%E5%8A%9B%E4%BA%86%E4%B9%9F%E4%B8%8D%E4%B8%80%E5%AE%9A%E6%B4%BB%EF%BC%8C%E4%BD%86%E6%98%AF%E5%8F%AF%E7%88%B1%E6%98%AF%E7%9C%9F%E7%9A%84%E2%9D%A4%EF%B8%8F" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HP-94%25-brightgreen?style=flat-square" alt="HP"/>
-  <img src="https://img.shields.io/badge/Buff-%E5%92%96%E5%95%A1%E5%9B%A0%20%C2%B7%20%E7%99%BD%E5%99%AA%E9%9F%B3%20%C2%B7%20%E6%8C%82%E6%9C%BA%E4%B8%AD-orange?style=flat-square" alt="Buff"/>
-  <img src="https://img.shields.io/badge/Status-%E7%B2%BE%E5%8A%9B%E5%85%85%E6%B2%9B%EF%BC%8C%E6%AD%A3%E5%9C%A8%E6%90%9E%E4%BA%8B%E6%83%85-ff69b4?style=flat-square" alt="Status"/>
+  <img src="https://img.shields.io/badge/HP-94%25-d8fa00?style=flat-square&labelColor=222122" alt="HP"/>
+  <img src="https://img.shields.io/badge/Buff-%E5%92%96%E5%95%A1%E5%9B%A0%20%C2%B7%20%E7%99%BD%E5%99%AA%E9%9F%B3%20%C2%B7%20%E6%8C%82%E6%9C%BA%E4%B8%AD-d8fa00?style=flat-square&labelColor=222122" alt="Buff"/>
+  <img src="https://img.shields.io/badge/Status-%E7%B2%BE%E5%8A%9B%E5%85%85%E6%B2%9B%EF%BC%8C%E6%AD%A3%E5%9C%A8%E6%90%9E%E4%BA%8B%E6%83%85-d8fa00?style=flat-square&labelColor=222122" alt="Status"/>
 </p>
 
 ---
@@ -131,6 +131,35 @@ AI原生创作者工具
 
 ---
 
+## 🎤 喜欢的虚拟歌手
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+<img src="https://pic.pngsucai.com/00/47/90/f066d5f06b498be0.webp" width="200" alt="洛天依"/>
+
+### 洛天依
+
+Vsinger旗下虚拟歌手
+代表作：普通DISCO、勾指起誓
+
+</td>
+<td align="center" width="50%">
+
+<img src="https://pic.pngsucai.com/00/29/77/f0dab875268b4490.webp" width="200" alt="初音未来"/>
+
+### 初音未来
+
+Crypton Future Media
+VOCALOID声库代表
+
+</td>
+</tr>
+</table>
+
+---
+
 ## 🦊 角色设定
 
 ```json
@@ -215,15 +244,15 @@ AI原生创作者工具
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=yuanchu114514-spec&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF69B4&text_color=C9D1D9&icon_color=FF69B4&include_all_commits=true&count_private=true" height="150" alt="GitHub Stats"/>
+<img src="https://github-readme-stats.vercel.app/api?username=yuanchu114514-spec&show_icons=true&hide_border=true&bg_color=222122&title_color=d8fa00&text_color=C9D1D9&icon_color=d8fa00&include_all_commits=true&count_private=true" height="150" alt="GitHub Stats"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuanchu114514-spec&hide_border=true&bg_color=0D1117&title_color=FF69B4&text_color=C9D1D9&layout=compact&langs_count=8" height="150" alt="Top Languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuanchu114514-spec&hide_border=true&bg_color=222122&title_color=d8fa00&text_color=C9D1D9&layout=compact&langs_count=8" height="150" alt="Top Languages"/>
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=yuanchu114514-spec&hide_border=true&background=0D1117&ring=FF69B4&fire=FF69B4&currStreakLabel=FF69B4" alt="GitHub Streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=yuanchu114514-spec&hide_border=true&background=222122&ring=d8fa00&fire=d8fa00&currStreakLabel=d8fa00" alt="GitHub Streak"/>
 
 </div>
 
@@ -240,12 +269,12 @@ AI原生创作者工具
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,16,18,20&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2d2d2d,50:222122,100:1a1a2e&height=100&section=footer" width="100%"/>
 
 <sub>🎵 *下一首：洛天依 — 勾指起誓*</sub>
 <br>
 <sub>✨ *页面最后更新：2026.12.31 · 主人今天也在努力活着*</sub>
 <br><br>
-<img src="https://komarev.com/ghpvc/?username=yuanchu114514-spec&color=ff69b4&style=flat-square&label=✨+ Visitors" alt="visitors"/>
+<img src="https://komarev.com/ghpvc/?username=yuanchu114514-spec&color=d8fa00&style=flat-square&label=✨+ Visitors&labelColor=222122" alt="visitors"/>
 
 </div>
