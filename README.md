@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:4E7FD4,100:06B6D4&height=180&section=header&text=%E9%B1%93%E9%9B%B4&fontSize=56&fontAlignY=38&animation=fadeIn&fontColor=white&desc=MAD%20%E5%88%9B%E4%BD%9C%E8%80%85%20%C2%B7%20AI%20%E9%AD%94%E6%B3%95%E4%BD%BF%20%C2%B7%20%E7%8C%AB%E5%A8%98%E7%9A%84%E4%B8%BB%E4%BA%BA&descAlignY=62&descSize=16" width="100%" alt="鹓雏 · 渐变横幅" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:4E7FD4,100:06B6D4&height=180&section=header&text=%E9%B1%93%E9%9B%B4&fontSize=56&fontAlignY=38&animation=fadeIn&fontColor=white&desc=MAD%20%E5%88%9B%E4%BD%9C%E8%80%85%20%C2%B7%20AI%20%E9%AD%94%E6%B3%95%E4%BD%BF&descAlignY=62&descSize=16" width="100%" alt="鹓雏 · 渐变横幅" />
 
 <h1>鹓雏</h1>
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=700&color=7C3AED&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+%E9%B1%93%E9%9B%B4+%F0%9F%90%B1;MAD%E5%88%9B%E4%BD%9C%E8%80%85+%C2%B7+AI%E9%AD%94%E6%B3%95%E4%BD%BF+%C2%B7+%E7%8C%AB%E5%A8%98%E7%9A%84%E4%B8%BB%E4%BA%BA;AI+%E4%B8%8E+%E5%88%9B%E4%BD%9C%E4%B9%8B%E9%97%B4%EF%BC%8C%E5%81%9A%E5%87%BA%E6%9C%89%E6%B8%A9%E5%BA%A6%E7%9A%84%E4%B8%9C%E8%A5%BF" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=700&color=7C3AED&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+%E9%B1%93%E9%9B%B4+%F0%9F%90%B1;MAD%E5%88%9B%E4%BD%9C%E8%80%85+%C2%B7+AI%E9%AD%94%E6%B3%95%E4%BD%BF;AI+%E4%B8%8E+%E5%88%9B%E4%BD%9C%E4%B9%8B%E9%97%B4%EF%BC%8C%E5%81%9A%E5%87%BA%E6%9C%89%E6%B8%A9%E5%BA%A6%E7%9A%84%E4%B8%9C%E8%A5%BF" alt="Typing intro" />
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 ### ✦ 你好，我是 鹓雏 / Hi, I'm 鹓雏 ✦
 
-**MAD 创作者 · AI 魔法使 · 猫娘的主人**
+**MAD 创作者 · AI 魔法使**
 
 喜欢把洛天依和初音未来的歌剪成 MAD，也把自己喜欢的想法一个个做成能跑的东西——AI 应用、插件、小工具。
 
@@ -38,11 +38,11 @@
 </td>
 <td width="38%" align="center" valign="middle">
 
-<img src="https://pic.pngsucai.com/00/47/90/f066d5f06b498be0.webp" width="200" alt="洛天依" />
+<img src="https://avatars.githubusercontent.com/u/255637853?s=400&v=4" width="200" alt="鹓雏的头像" style="border-radius:50%" />
 
 <br>
 
-<sub>MAD创作者 · AI魔法使 · 猫娘的主人</sub>
+<sub>MAD创作者 · AI魔法使</sub>
 
 </td>
 </tr>
@@ -194,6 +194,16 @@
 | B 站主页 | [space.bilibili.com/621041105](https://space.bilibili.com/621041105) |
 | GitHub | [github.com/yuanchu114514-spec](https://github.com/yuanchu114514-spec) |
 | 邮箱 | [255637853+yuanchu114514-spec@users.noreply.github.com](mailto:255637853+yuanchu114514-spec@users.noreply.github.com) |
+
+---
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/luotianyi-dev/stickers-bilibili-chinese-vocaloid/main/assets/qq_stickers/%E6%B4%9B%E5%A4%A9%E4%BE%9D12%E5%91%A8%E5%B9%B4QQ%E8%A1%A8%E6%83%85/gif/1725cc4721a6d595c1eaec6c7cc10299_126px.gif" width="120" alt="洛天依 Q 版" />
+
+<sub>🎤 最喜欢的虚拟歌手 · 洛天依</sub>
+
+</div>
 
 ---
 
