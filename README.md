@@ -5,7 +5,7 @@
 <h1>鹓雏</h1>
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=700&color=7C3AED&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+%E9%B1%93%E9%9B%85+%F0%9F%90%B1;MAD%E5%88%9B%E4%BD%9C%E8%80%85+%C2%B7+AI%E9%AD%94%E6%B3%95%E4%BD%BF;AI+%E4%B8%8E+%E5%88%9B%E4%BD%9C%E4%B9%8B%E9%97%B4%EF%BC%8C%E5%81%9A%E5%87%BA%E6%9C%89%E6%B8%A9%E5%BA%A6%E7%9A%84%E4%B8%9C%E8%A5%BF" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=700&color=7C3AED&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+%E9%B9%93%E9%9B%8F+%F0%9F%90%B1;MAD%E5%88%9B%E4%BD%9C%E8%80%85+%C2%B7+AI%E9%AD%94%E6%B3%95%E4%BD%BF;AI+%E4%B8%8E+%E5%88%9B%E4%BD%9C%E4%B9%8B%E9%97%B4%EF%BC%8C%E5%81%9A%E5%87%BA%E6%9C%89%E6%B8%A9%E5%BA%A6%E7%9A%84%E4%B8%9C%E8%A5%BF" alt="Typing intro" />
 </p>
 
 <p align="center">
