@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:4E7FD4,100:06B6D4&height=180&section=header&text=%E9%B1%93%E9%9B%B4&fontSize=56&fontAlignY=38&animation=fadeIn&fontColor=white&desc=MAD%20%E5%88%9B%E4%BD%9C%E8%80%85%20%C2%B7%20AI%20%E9%AD%94%E6%B3%95%E4%BD%BF&descAlignY=62&descSize=16" width="100%" alt="鹓雏 · 渐变横幅" />
+<img src="https://raw.githubusercontent.com/yuanchu114514-spec/yuanchu114514-spec/main/assets/banner-swallow.jpg" width="100%" alt="顶部横幅 · 燕子与天空" />
 
 <h1>鹓雏</h1>
 
@@ -223,4 +223,4 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4E7FD4,100:7C3AED&height=120&section=footer&animation=twinkling" width="100%" alt="footer" />
+<img src="https://raw.githubusercontent.com/yuanchu114514-spec/yuanchu114514-spec/main/assets/banner-swallow.jpg" width="100%" alt="底部横幅 · 燕子与天空" />
