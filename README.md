@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:222122,100:2d2d2d&height=200&section=header&text=%E9%B9%93%E9%9B%AB%20%C2%B7%20%E6%AD%A3%E5%9C%A8%E8%BD%BD%E5%85%A5%E4%B8%AD&fontSize=40&fontColor=d8fa00&animation=fadeIn&fontAlignY=38&desc=MAD%E5%88%9B%E4%BD%9C%E8%80%85%20%C2%B7%20AI%E9%AD%94%E6%B3%95%E4%BD%BF%20%C2%B7%20%E7%8C%AB%E5%A8%98%E7%9A%84%E4%B8%BB%E4%BA%BA&descAlignY=58&descSize=16&descColor=ffffff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:222122,100:2d2d2d&height=200&section=header&text=%E9%B9%93%E9%9B%8F%20%C2%B7%20%E6%AD%A3%E5%9C%A8%E8%BD%BD%E5%85%A5%E4%B8%AD&fontSize=40&fontColor=d8fa00&animation=fadeIn&fontAlignY=38&desc=MAD%E5%88%9B%E4%BD%9C%E8%80%85%20%C2%B7%20AI%E9%AD%94%E6%B3%95%E4%BD%BF%20%C2%B7%20%E7%8C%AB%E5%A8%98%E7%9A%84%E4%B8%BB%E4%BA%BA&descAlignY=58&descSize=16&descColor=ffffff" width="100%"/>
 
 </div>
 
