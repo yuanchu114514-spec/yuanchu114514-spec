@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://space.bilibili.com/621041105"><img src="https://img.shields.io/badge/Bilibili-FB7299?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili"/></a>
   <a href="https://github.com/yuanchu114514-spec"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/MAIMAI%20DX-1155cc?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiwyQzYuNDgsMiAyLDYuNDggMiw xMkMyczQuNDgsMTAgMTAsMTBTMjIsMTcuNTIgMjIsMTJTMjAuNDgsMiAxMiwyWiIvPjwvc3ZnPg==" alt="maimai"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/MAIMAI%20DX-1155cc?style=for-the-badge" alt="maimai"/></a>
 </p>
 
 <p align="center">
@@ -27,14 +27,18 @@ Buff: ☕ 咖啡因 · 🎧 白噪音 · 🐱 挂机中
 
 ---
 
-## 📦 装备栏
+## 📦 技能栏
 
-| 装备 | 等级 | 说明 |
+| 技能 | 等级 | 说明 |
 |:----|:----:|:------|
-| 🧠 **nexus-brain** | ![Stars](https://img.shields.io/badge/★★★★☆-gold?style=flat-square) | 自家炼的AI猫娘系统，已开源 |
-| 🎬 **After Effects** | ![Stars](https://img.shields.io/badge/★★★★☆-gold?style=flat-square) | 静止系MAD，播放7.1万 |
-| 🛠️ **AE插件** | ![Stars](https://img.shields.io/badge/★★★★☆-gold?style=flat-square) | PathCurvatureController等 |
+| 🎬 **MAD制作** | ![Stars](https://img.shields.io/badge/★★★★☆-gold?style=flat-square) | 静止系MAD，B站播放7.1万 |
 | 🎮 **舞萌** | ![Rating](https://img.shields.io/badge/Rating%2011554-1155cc?style=flat-square) | 手台练习中，目标15000 |
+| 🐍 **Python** | ![Stars](https://img.shields.io/badge/★★★★☆-gold?style=flat-square) | 85%，主力语言 |
+| ☕ **Java Spring** | ![Stars](https://img.shields.io/badge/★★★☆☆-gold?style=flat-square) | 后端开发 |
+| 🧮 **C语言** | ![Stars](https://img.shields.io/badge/★★★☆☆-gold?style=flat-square) | 数据结构基础 |
+| 📊 **数据结构** | ![Stars](https://img.shields.io/badge/★★★☆☆-gold?style=flat-square) | 871考研内容，持续学习中 |
+| 🎬 **After Effects** | ![Stars](https://img.shields.io/badge/★★★★☆-gold?style=flat-square) | 插件开发（PathCurvatureController等） |
+| 🎮 **绝区零** | ![Stars](https://img.shields.io/badge/★★★★☆-gold?style=flat-square) | 喜欢的游戏 |
 | 🐱 **Keystone** | ![Stars](https://img.shields.io/badge/★★★☆☆-gold?style=flat-square) | AI原生创作者工具，研发中 |
 
 ---
@@ -79,6 +83,9 @@ Buff: ☕ 咖啡因 · 🎧 白噪音 · 🐱 挂机中
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go"/>
@@ -88,10 +95,10 @@ Buff: ☕ 咖啡因 · 🎧 白噪音 · 🐱 挂机中
 
 ```
 🐍 Python     ████████░░  85%
-🎬 AE        ████████░░  80%
+☕ Java       ███████░░░  70%
+🧮 C          ██████░░░░  60%
 🔧 JS/TS     ███████░░░  70%
 🧠 LLM/RAG   ████████░░  75%
-🐹 Golang    █████░░░░░  50%  ← 最近在摸
 ```
 
 ---
@@ -102,6 +109,17 @@ Buff: ☕ 咖啡因 · 🎧 白噪音 · 🐱 挂机中
 |:----|:----:|
 | 🎤 普通DISCO | 洛天依 |
 | 🎤 勾指起誓 | 洛天依 |
+
+---
+
+## 🎮 喜欢的游戏
+
+<p align="center">
+  <img src="https://img.shields.io/badge/绝区零-4A90D9?style=for-the-badge" alt="Zenless Zone Zero"/>
+  <img src="https://img.shields.io/badge/鸣潮-FF6B9D?style=for-the-badge" alt="Wuthering Waves"/>
+  <img src="https://img.shields.io/badge/异环-9B59B6?style=for-the-badge" alt="Neverness to Everness"/>
+  <img src="https://img.shields.io/badge/舞萌%20DX-1155cc?style=for-the-badge" alt="maimai"/>
+</p>
 
 ---
 
