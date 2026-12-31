@@ -1,23 +1,22 @@
-<div align="center">
+<h1 align="center">🎤 鹓雏 · 正在载入中...</h1>
 
-# 🎤 鹓雏 · 正在载入中...
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FF69B4&center=true&vCenter=true&width=435&lines=%E4%BB%8A%E5%A4%A9%E4%B9%9F%E5%9C%A8%E5%8A%AA%E5%8A%9B%EF%BC%8C%E4%B8%8D%E5%8A%AA%E5%8A%9B%E5%B0%B1%E4%BC%9A%E6%AD%BB%E5%93%9E%F0%9F%90%B1;%E5%8A%AA%E5%8A%9B%E4%BA%86%E4%B9%9F%E4%B8%8D%E4%B8%80%E5%AE%9A%E6%B4%BB%EF%BC%8C%E4%BD%86%E6%98%AF%E5%8F%AF%E7%88%B1%E6%98%AF%E7%9C%9F%E7%9A%84%E2%9D%A4%EF%B8%8F" alt="Typing SVG" />
+</p>
 
-```
-─▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░] 94%
-```
+<p align="center">
+  <a href="https://space.bilibili.com/621041105"><img src="https://img.shields.io/badge/Bilibili-FB7299?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili"/></a>
+  <a href="https://github.com/yuanchu114514-spec"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/MAIMAI%20DX-1155cc?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiwyQzYuNDgsMiAyLDYuNDggMiw xMkMyczQuNDgsMTAgMTAsMTBTMjIsMTcuNTIgMjIsMTJTMjAuNDgsMiAxMiwyWiIvPjwvc3ZnPg==" alt="maimai"/></a>
+</p>
 
-```
-／l、              
-　 　（ﾟ､ ｡ ７ 　　　　← 今天也在努力
-　 　 |、 ~ヽ　　　　　　不努力就会死
-　 　 じしf_, )ノ　  　  努力了也不一定活
-```
-
-**♪ 正在播放：洛天依 — 普通DISCO**　　　　
+<p align="center">
+  <img src="https://img.shields.io/badge/HP-94%25-brightgreen?style=flat-square" alt="HP"/>
+  <img src="https://img.shields.io/badge/Buff-%E5%92%96%E5%95%A1%E5%9B%A0%20%C2%B7%20%E7%99%BD%E5%99%AA%E9%9F%B3%20%C2%B7%20%E6%8C%82%E6%9C%BA%E4%B8%AD-orange?style=flat-square" alt="Buff"/>
+  <img src="https://img.shields.io/badge/Status-%E7%B2%BE%E5%8A%9B%E5%85%85%E6%B2%9B%EF%BC%8C%E6%AD%A3%E5%9C%A8%E6%90%9E%E4%BA%8B%E6%83%85-ff69b4?style=flat-square" alt="Status"/>
+</p>
 
 ---
-
-</div>
 
 ## 🎮 当前状态
 
@@ -26,15 +25,19 @@ HP  ██████████  94%  （精力充沛，正在搞事情）
 Buff: ☕ 咖啡因 · 🎧 白噪音 · 🐱 挂机中
 ```
 
+---
+
 ## 📦 装备栏
 
 | 装备 | 等级 | 说明 |
 |:----|:----:|:------|
-| 🧠 **nexus-brain** | ★★★★☆ | 自家炼的AI猫娘系统，已开源 |
-| 🎬 **After Effects** | ★★★★☆ | 静止系MAD，播放7.1万 |
-| 🛠️ **AE插件** | ★★★★☆ | PathCurvatureController等 |
-| 🎮 **舞萌** | Rating **11554** | 手台练习中，目标15000 |
-| 🐱 **Keystone** | ★★★☆☆ | AI原生创作者工具，研发中 |
+| 🧠 **nexus-brain** | ![Stars](https://img.shields.io/badge/★★★★☆-gold?style=flat-square) | 自家炼的AI猫娘系统，已开源 |
+| 🎬 **After Effects** | ![Stars](https://img.shields.io/badge/★★★★☆-gold?style=flat-square) | 静止系MAD，播放7.1万 |
+| 🛠️ **AE插件** | ![Stars](https://img.shields.io/badge/★★★★☆-gold?style=flat-square) | PathCurvatureController等 |
+| 🎮 **舞萌** | ![Rating](https://img.shields.io/badge/Rating%2011554-1155cc?style=flat-square) | 手台练习中，目标15000 |
+| 🐱 **Keystone** | ![Stars](https://img.shields.io/badge/★★★☆☆-gold?style=flat-square) | AI原生创作者工具，研发中 |
+
+---
 
 ## 🦊 角色设定
 
@@ -50,6 +53,8 @@ Buff: ☕ 咖啡因 · 🎧 白噪音 · 🐱 挂机中
   }
 }
 ```
+
+---
 
 ## 📊 近期战绩
 
@@ -68,7 +73,18 @@ Buff: ☕ 咖啡因 · 🎧 白噪音 · 🐱 挂机中
 └──────────────────────────────────────┘
 ```
 
+---
+
 ## 🐍 技术栈
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go"/>
+  <img src="https://img.shields.io/badge/Adobe%20After%20Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white" alt="AE"/>
+  <img src="https://img.shields.io/badge/LLM%2FRAG-412991?style=for-the-badge&logo=openai&logoColor=white" alt="LLM"/>
+</p>
 
 ```
 🐍 Python     ████████░░  85%
@@ -78,6 +94,7 @@ Buff: ☕ 咖啡因 · 🎧 白噪音 · 🐱 挂机中
 🐹 Golang    █████░░░░░  50%  ← 最近在摸
 ```
 
+---
 
 ## 🎵 最近在听
 
@@ -86,12 +103,14 @@ Buff: ☕ 咖啡因 · 🎧 白噪音 · 🐱 挂机中
 | 🎤 普通DISCO | 洛天依 |
 | 🎤 勾指起誓 | 洛天依 |
 
+---
+
 ## 📫 找到我
 
-| 平台 | 传送门 |
-|:----|:-------|
-| 🎬 **B站** | https://space.bilibili.com/621041105 |
-| 🐙 **GitHub** | https://github.com/yuanchu114514-spec |
+<p align="center">
+  <a href="https://space.bilibili.com/621041105"><img src="https://img.shields.io/badge/Bilibili-621041105-FB7299?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili"/></a>
+  <a href="https://github.com/yuanchu114514-spec"><img src="https://img.shields.io/badge/GitHub-yuanchu114514--spec-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+</p>
 
 ---
 
@@ -100,5 +119,7 @@ Buff: ☕ 咖啡因 · 🎧 白噪音 · 🐱 挂机中
 <sub>🎵 *下一首：洛天依 — 勾指起誓*</sub>
 <br>
 <sub>✨ *页面最后更新：2026.12.31 · 主人今天也在努力活着*</sub>
+<br><br>
+<img src="https://komarev.com/ghpvc/?username=yuanchu114514-spec&color=ff69b4&style=flat-square&label=✨+ Visitors" alt="visitors"/>
 
 </div>
